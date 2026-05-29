@@ -1,0 +1,33 @@
+Starting project at C:\Users\User\mi-plataforma-tutores
+› Unversioned @expo/metro-config@0.6.0 is being used. Bundling apps may not work as expected, and is subject to breaking changes. Install expo or set the app.json sdkVersion to use a stable version of @expo/metro-config.
+Starting Metro Bundler
+Your JavaScript transform cache is empty, rebuilding (this may take a minute).
+Unrecognized event: {"type":"server_listening","address":"::","port":19000,"family":"IPv6"}
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▄▄▄ ▀▀▀█ █ ▄▄▄▄▄ █
+█ █   █ ██▄▀ █ ▀███ █   █ █
+█ █▄▄▄█ ██▀▄ ▄ ██▀█ █▄▄▄█ █
+█▄▄▄▄▄▄▄█ ▀▄█ ▀ ▀ █▄▄▄▄▄▄▄█
+█▄ ▀▄▄█▄▀█▄▀█▄██▀ ▀▄█▀█▀▀▄█
+█▄██  ▀▄▀█▄██▄█  ▄ ▄▀▀▄▀▀ █
+█▀█▄ █▀▄█ ▄ █▀█▄ █ ▄ ▀█▀ ██
+█ ▄▀   ▄▀▀ ▀█▀▄█ ██▄▄▀▄▀  █
+█▄███▄▄▄█ ▄▀ ▄▄   ▄▄▄  ▄▀▄█
+█ ▄▄▄▄▄ ██▄▄▀▄  █ █▄█ ███ █
+█ █   █ █ ▀█▄ ██▄▄▄  ▄ █▀▀█
+█ █▄▄▄█ █▀█▄  █▄█▄▀▀▀▄█   █
+█▄▄▄▄▄▄▄█▄█▄▄██▄▄▄▄▄▄▄███▄█
+
+› Metro waiting on exp://10.220.77.78:19000
+› Scan the QR code above with Expo Go (Android) or the Camera app (iOS)
+
+› Press a │ open Android
+› Press w │ open web
+
+› Press r │ reload app
+› Press m │ toggle menu
+
+› Press ? │ show all commands
+
+Logs for your project will appear below. Press Ctrl+C to exit.
+Started Metro Bundler
